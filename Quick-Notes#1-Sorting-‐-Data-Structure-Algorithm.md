@@ -780,6 +780,14 @@ SNO | Sort | Definition | Time Complexity | Space Complexity | Stability | Suita
 9 | Bucket sort | Distributes elements into a number of buckets, then sorts each bucket   individually, often using another sorting algorithm or recursively applying   bucket sort | Average-Case   time complexity varies depending    on the sorting algorithm used to sort the buckets | Depends on the sorting algorithm used for the buckets | Stable | Large Data Sets
 
 
+Counting Sort and Radix Sort for integer sorting, 
+Bucket Sort for distributed data, 
+Merge Sort for linked lists due to its consistent performance
+ 
+Remember that these characteristics and suitability may vary based on the context, constraints, and properties of the data being sorted. Hence, choosing the appropriate sorting algorithm depends on the specific requirements and constraints of the problem at hand
+
+
+
 
 <!--EndFragment-->
 </body>
